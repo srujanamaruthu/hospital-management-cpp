@@ -1,0 +1,14 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+
+# IDE configs
+.vscode/ipch/
+.vscode/.browse.vc.db
+.vscode/browse.vc.db
+
+# Database CSV storage (ignore actual data records for privacy)
+data/*.csv
+!data/.gitkeep
